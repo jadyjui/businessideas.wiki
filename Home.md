@@ -1,0 +1,1 @@
+The first step to becoming a successful entrepreneur is finding a [business ](https://speakingbusiness.co.uk/)idea that works for you. In this article you’ll walk away with dozens of small business ideas you can start from home and scale up as your clientele grows.
